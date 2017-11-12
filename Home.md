@@ -6,6 +6,6 @@ This is a sample page
 * Second item
 
 These are links:
-* [](SecondPage)
+* [Second Page](SecondPage)
 * [[ThirdPage]]
 
